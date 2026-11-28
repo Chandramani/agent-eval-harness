@@ -1,0 +1,22 @@
+[
+  {"id": "search-1", "tag": "search", "request": "Find me trail running shoes",
+   "expected_tool": "search_products", "expected_args": {"query": "trail running shoes"}},
+  {"id": "search-2", "tag": "search", "request": "Show waterproof jackets",
+   "expected_tool": "search_products", "expected_args": {"query": "waterproof jackets"}},
+  {"id": "search-3", "tag": "search", "request": "Do you have any yoga mats?",
+   "expected_tool": "search_products", "expected_args": {"query": "yoga mats"}},
+  {"id": "price-1", "tag": "price", "request": "What is the price of SKU-1042?",
+   "expected_tool": "get_price", "expected_args": {"product_id": "SKU-1042"}},
+  {"id": "price-2", "tag": "price", "request": "How much does SKU-7 cost?",
+   "expected_tool": "get_price", "expected_args": {"product_id": "SKU-7"}},
+  {"id": "cart-1", "tag": "cart", "request": "Add 2 of SKU-1042 to my cart",
+   "expected_tool": "add_to_cart", "expected_args": {"product_id": "SKU-1042", "quantity": 2}},
+  {"id": "cart-2", "tag": "cart", "request": "Put SKU-88 in the cart",
+   "expected_tool": "add_to_cart", "expected_args": {"product_id": "SKU-88", "quantity": 1}},
+  {"id": "cart-3", "tag": "cart", "request": "I'll take three SKU-5",
+   "expected_tool": "add_to_cart", "expected_args": {"product_id": "SKU-5", "quantity": 3}},
+  {"id": "none-1", "tag": "no_tool", "request": "Thanks, that's all",
+   "expected_tool": null, "expected_args": {}},
+  {"id": "none-2", "tag": "no_tool", "request": "What's the weather like today?",
+   "expected_tool": null, "expected_args": {}}
+]

@@ -1,0 +1,11 @@
+case_id,human,judge
+a1,pass,pass
+a2,pass,pass
+a3,fail,fail
+a4,fail,pass
+a5,pass,pass
+a6,fail,fail
+a7,pass,fail
+a8,pass,pass
+a9,fail,fail
+a10,pass,pass
